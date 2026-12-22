@@ -25,3 +25,11 @@ npx -y signetroom-cli --domain acme.com --json
 - `0`: Passed (`score >= --min-score`)
 - `1`: Score below `--min-score`
 - `2`: Usage, network, or API error
+
+## Live Research & Free Browser Tools
+
+- **2026 Primary Research:** [B2B SaaS Trust Center Index](https://signetroom.com/benchmarks/b2b-trust-center-index) — Across 75 B2B SaaS vendors, **62.7%** operate a public Trust Center and **69.3%** publish an RFC 9116 `/.well-known/security.txt` file.
+- **Free Browser Utilities:**
+  - [RFC 9116 security.txt Generator](https://signetroom.com/tools/security-txt-generator) — Generate a spec-compliant `/.well-known/security.txt` with expiration and PGP fields.
+  - [Subprocessor List Diff Tool](https://signetroom.com/tools/subprocessor-diff) — Compare GDPR Art. 28 vendor subprocessor lists and produce clean change summaries.
+- **Live Keyless Scanner:** [signetroom.com](https://signetroom.com) — Instant B2B Trust Posture verification across TLS, HSTS, CSP, DMARC, CAA, DNSSEC, and `security.txt`.
