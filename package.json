@@ -1,0 +1,40 @@
+{
+  "name": "signetroom-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI & GitHub Action for B2B Trust Room cryptographic posture verification (TLS, HSTS, CSP, SPF, DMARC, CAA, DNSSEC, security.txt).",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "signetroom-cli": "./bin/signetroom.mjs",
+    "signetroom": "./bin/signetroom.mjs"
+  },
+  "files": [
+    "bin/signetroom.mjs",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "trust-center",
+    "b2b-security",
+    "dmarc",
+    "hsts",
+    "caa",
+    "gdpr",
+    "soc2",
+    "github-action",
+    "cli",
+    "signetroom"
+  ],
+  "homepage": "https://signetroom.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karimdjermoun-svg/signetroom-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/karimdjermoun-svg/signetroom-cli/issues"
+  }
+}

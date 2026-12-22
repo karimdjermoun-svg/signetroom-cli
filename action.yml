@@ -1,0 +1,26 @@
+name: "SignetRoom Cryptographic Posture Check"
+description: "Verify your B2B domain's live TLS, HSTS, CSP, SPF, DMARC, CAA, DNSSEC, and security.txt posture in CI."
+author: "SignetRoom"
+inputs:
+  domain:
+    description: "Domain to verify (e.g. acme.com)"
+    required: true
+  min-score:
+    description: "Minimum passing posture score (0-100)"
+    required: false
+    default: "80"
+  json:
+    description: "Set to 'true' for JSON output"
+    required: false
+    default: "false"
+runs:
+  using: "composite"
+  steps:
+    - name: Run SignetRoom posture check
+      shell: bash
+      run: |
+        ARGS="--domain ${{ inputs.domain }} --min-score ${{ inputs.min-score }} --ref github-action"
+        if [ "${{ inputs.json }}" = "true" ]; then
+          ARGS="$ARGS --json"
+        fi
+        node "${{ github.action_path }}/bin/signetroom.mjs" $ARGS
