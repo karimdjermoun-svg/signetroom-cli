@@ -26,6 +26,31 @@ npx -y signetroom-cli --domain acme.com --json
 - `1`: Score below `--min-score`
 - `2`: Usage, network, or API error
 
+## Run in CI + Live Badge
+
+Add this workflow to `.github/workflows/signetroom.yml` in your repository:
+
+```yaml
+name: SignetRoom Cryptographic Posture Check
+on: [push, pull_request]
+jobs:
+  signetroom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: karimdjermoun-svg/signetroom-cli@v0.1.0
+        with:
+          domain: acme.com
+          min-score: "80"
+```
+
+Show a live badge in your README (the image shows the latest stored result for that target, or 'Check Score' if none is stored yet):
+
+```markdown
+[![SignetRoom trust posture rating](https://signetroom.com/badge/signetroom.svg?size=micro)](https://signetroom.com/t/signetroom)
+```
+
+Create your own badge at [signetroom.com/badges](https://signetroom.com/badges). SignetRoom is a technical posture check, not an AICPA/ISO auditor, not legal counsel, and not SOC 2 or ISO 27001 certification (see disclaimer above).
+
 ## Live Research & Free Browser Tools
 
 - **2026 Primary Research:** [B2B SaaS Trust Center Index](https://signetroom.com/benchmarks/b2b-trust-center-index) — Across 75 B2B SaaS vendors, **62.7%** operate a public Trust Center and **69.3%** publish an RFC 9116 `/.well-known/security.txt` file.
