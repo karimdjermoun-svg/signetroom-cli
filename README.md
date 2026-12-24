@@ -1,5 +1,12 @@
 # signetroom (CLI & GitHub Action)
 
+<!-- live-badge-marketplace-mesh -->
+[![SignetRoom Live Trust Badge](https://signetroom.com/badge/signetroom.com.svg)](https://signetroom.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-SignetRoom%20Crypto%20Posture%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check)
+
+> **Embed your own live badge:** [Generate a free SVG trust badge at signetroom.com/badges](https://signetroom.com/badges) · **CI/CD Gate:** [Install from GitHub Marketplace](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check)
+<!-- /live-badge-marketplace-mesh -->
+
+
 Zero-dependency MIT CLI and composite GitHub Action for checking any B2B domain's live cryptographic security posture (HTTPS/TLS, HSTS, CSP, X-Frame-Options, Referrer-Policy, Permissions-Policy, SPF, DMARC, CAA, DNSSEC, and `/.well-known/security.txt`) via SignetRoom's keyless public API (`GET https://signetroom.com/api/check`).
 
 > **Disclaimer:** Technical posture check only. SignetRoom is **not** an AICPA/ISO auditor, **not** legal counsel, and **not** SOC 2 or ISO 27001 certification.
